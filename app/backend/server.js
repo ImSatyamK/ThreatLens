@@ -4,8 +4,10 @@ import cors from 'cors';
 import cookieParser from 'cookie-parser';
 
 import { connectDB } from './config/db.js';
-import authRoutes from './routes/auth.route.js';
+import { authRouter } from './routes/auth.route.js';
 import { projectRouter } from './routes/project.route.js';
+import { eventRouter } from './routes/event.route.js';
+
 
 const app = express();
 
@@ -21,8 +23,9 @@ app.get('/api/health', (req, res) => {
     res.status(200).json({ status: 'active', message: 'Server is running' });
 });
 
-app.use('/api/auth', authRoutes);
+app.use('/api/auth', authRouter);
 app.use('/api/projects', projectRouter);
+app.use('/api/events', eventRouter);
 
 app.use((err, req, res, next) => {
     console.error(err.stack);
