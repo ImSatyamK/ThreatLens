@@ -19,6 +19,7 @@ function Footer() {
             <Link to="/howitworks" className="hover:text-blue-400">How It Works</Link>
             <Link to="/pricing" className="hover:text-blue-400">Pricing</Link>
             <Link to="/dashboard" className="hover:text-blue-400">Dashboard</Link>
+            <Link to="/projects" className="hover:text-blue-400">Projects</Link>
           </div>
 
           <div className="flex flex-col gap-2 text-sm">

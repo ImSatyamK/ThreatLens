@@ -12,6 +12,7 @@ import Support from "./Pages/Support";
 import Faqs from "./Pages/FAQS";
 import Terms from "./Pages/Terms";
 import HowItWorks from "./Pages/Steps";
+import Projects from "./Pages/Projects";
 
 
 
@@ -31,6 +32,7 @@ function App() {
         <Route path="/faqs" element={<Faqs />} />
         <Route path="/terms" element={<Terms />} />
         <Route path="/howitworks" element={<HowItWorks />} />
+         <Route path="/projects" element={<Projects />} />
       </Routes>
       <Footer />
     </>

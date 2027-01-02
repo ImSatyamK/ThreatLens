@@ -65,23 +65,43 @@ function Signup() {
 
         <div className="flex flex-col gap-1 mb-4">
           <label className="text-xs text-gray-400">Full Name</label>
-          <input type="text" placeholder="Your name" required value={name}
-            onChange={(e) => setName(e.target.value)} className={inputClass} />
+          <input
+            type="text"
+            placeholder="Your name"
+            required
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            className={inputClass}
+          />
         </div>
 
         <div className="flex flex-col gap-1 mb-4">
           <label className="text-xs text-gray-400">Email</label>
-          <input type="email" placeholder="name@example.com" required value={email}
-            onChange={(e) => setEmail(e.target.value)} className={inputClass} />
+          <input
+            type="email"
+            placeholder="name@example.com"
+            required
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className={inputClass}
+          />
         </div>
 
         <div className="flex flex-col gap-1 mb-4">
           <label className="text-xs text-gray-400">Password</label>
           <div className="relative">
-            <input type={showPassword ? "text" : "password"} placeholder="Create a password"
-              required value={password} onChange={(e) => setPassword(e.target.value)}
-              className={`${inputClass} pr-9`} />
-            <span onClick={() => setShowPassword(!showPassword)} className={eyeClass}>
+            <input
+              type={showPassword ? "text" : "password"}
+              placeholder="Create a password"
+              required
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              className={`${inputClass} pr-9`}
+            />
+            <span
+              onClick={() => setShowPassword(!showPassword)}
+              className={eyeClass}
+            >
               {showPassword ? "🙈" : "👁️"}
             </span>
           </div>
@@ -90,19 +110,31 @@ function Signup() {
         <div className="flex flex-col gap-1 mb-6">
           <label className="text-xs text-gray-400">Confirm Password</label>
           <div className="relative">
-            <input type={showConfirmPassword ? "text" : "password"} placeholder="Re-enter your password"
-              required value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)}
-              className={`${inputClass} pr-9`} />
-            <span onClick={() => setShowConfirmPassword(!showConfirmPassword)} className={eyeClass}>
+            <input
+              type={showConfirmPassword ? "text" : "password"}
+              placeholder="Re-enter your password"
+              required
+              value={confirmPassword}
+              onChange={(e) => setConfirmPassword(e.target.value)}
+              className={`${inputClass} pr-9`}
+            />
+            <span
+              onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+              className={eyeClass}
+            >
               {showConfirmPassword ? "🙈" : "👁️"}
             </span>
           </div>
         </div>
 
-        {error && <p className="text-red-400 text-xs text-center mb-3">{error}</p>}
+        {error && (
+          <p className="text-red-400 text-xs text-center mb-3">{error}</p>
+        )}
 
-        <button type="submit"
-          className="w-full cursor-pointer bg-blue-600 text-white font-semibold text-sm py-2 rounded-lg hover:bg-blue-500 transition">
+        <button
+          type="submit"
+          className="w-full cursor-pointer bg-blue-600 text-white font-semibold text-sm py-2 rounded-lg hover:bg-blue-500 transition"
+        >
           Sign Up
         </button>
 
@@ -114,7 +146,9 @@ function Signup() {
 
         <p className="text-sm text-gray-400 text-center">
           Already have an account?{" "}
-          <Link to="/login" className="text-blue-400 font-medium">Login</Link>
+          <Link to="/login" className="text-blue-400 font-medium">
+            Login
+          </Link>
         </p>
       </form>
     </AuthLayout>

@@ -13,6 +13,7 @@ function Header() {
       <nav className="hidden gap-8 text-sm font-medium text-gray-300 md:flex">
         <Link to="/" className="transition hover:text-blue-400">Home</Link>
          <Link to="/dashboard" className="transition hover:text-blue-400">Dashboard</Link>
+          <Link to="/projects" className="transition hover:text-blue-400">Projects</Link>
         <Link to="/features" className="transition hover:text-blue-400">Features</Link>
         <Link to="/pricing" className="transition hover:text-blue-400">Pricing</Link>
         <Link to="/about" className="transition hover:text-blue-400">About</Link>
